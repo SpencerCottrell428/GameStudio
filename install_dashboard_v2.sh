@@ -132,7 +132,7 @@ html,body{background:#001a1a;min-height:100vh;overflow-x:hidden}
       actually plays games makes one.
     </div>
     <div class="builder-links">
-      <a href="https://github.com/colonel1223/GameStudio" target="_blank">&#9632; GitHub Repository</a>
+      <a href="https://github.com/SpencerCottrell428/GameStudio" target="_blank">&#9632; GitHub Repository</a>
       <a href="https://colonel1223.net" target="_blank">&#9632; colonel1223.net</a>
     </div>
     <div class="builder-meta">
@@ -252,7 +252,7 @@ html,body{background:#001a1a;min-height:100vh;overflow-x:hidden}
 <div class="W">
 <div class="Wt"><div class="Wn">git log --oneline --graph — Live Repository</div><div class="Wb">_</div><div class="Wb">&#9633;</div><div class="Wb">X</div></div>
 <div class="T Ts" id="git-log" style="min-height:80px">
-<span class="cd">Fetching from github.com/colonel1223/GameStudio ...</span>
+<span class="cd">Fetching from github.com/SpencerCottrell428/GameStudio ...</span>
 </div>
 </div>
 
@@ -334,7 +334,7 @@ html,body{background:#001a1a;min-height:100vh;overflow-x:hidden}
 </div>
 
 <div class="repo-link">
-<a href="https://github.com/colonel1223/GameStudio" target="_blank">&#9632; View Full Source on GitHub -> colonel1223/GameStudio</a>
+<a href="https://github.com/SpencerCottrell428/GameStudio" target="_blank">&#9632; View Full Source on GitHub -> SpencerCottrell428/GameStudio</a>
 </div>
 <div style="height:32px"></div>
 </div>
@@ -374,7 +374,7 @@ var bootLines=[
   'Binding IPC: /tmp/umbral_ipc.sock',
   'X11 framebuffer: 1920x1080@60Hz',
   'GTK theme: LinuxClassic2001',
-  'github.com/colonel1223/GameStudio [CONNECTED]',
+  'github.com/SpencerCottrell428/GameStudio [CONNECTED]',
   '',
   'UMBRAL STUDIO v2.0 — ALL SYSTEMS NOMINAL',
   'Welcome, Spencer. Let\'s build something real.',
@@ -473,7 +473,7 @@ function startThoughts(){
 
 /* ═══ GITHUB API ═══ */
 function fetchGH(){
-  var api='https://api.github.com/repos/colonel1223/GameStudio';
+  var api='https://api.github.com/repos/SpencerCottrell428/GameStudio';
 
   fetch(api+'/commits?per_page=20').then(function(r){return r.json()}).then(function(commits){
     if(!Array.isArray(commits))return;
@@ -516,7 +516,7 @@ function fetchGH(){
       el.appendChild(ln);
     });
     var f=document.createElement('div');
-    f.innerHTML='<br><span class="cd">'+commits.length+' commits | </span><span class="cc">colonel1223/GameStudio</span>';
+    f.innerHTML='<br><span class="cd">'+commits.length+' commits | </span><span class="cc">SpencerCottrell428/GameStudio</span>';
     el.appendChild(f);
 
     /* devlog - human-readable timeline */

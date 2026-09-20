@@ -10,7 +10,7 @@
 
 > One developer. Ten AI agents. A game about a shadow learning to dance with light.
 
-**[Live Dashboard](https://colonel1223.github.io/GameStudio/)** · **[Design Document](agents/output/FULL_DESIGN_DOC.md)** · **[Game Scripts](game/src/)**
+**[Live Dashboard](https://spencercottrell428.github.io/GameStudio/)** · **[Design Document](agents/output/FULL_DESIGN_DOC.md)** · **[Game Scripts](game/src/)**
 
 ---
 

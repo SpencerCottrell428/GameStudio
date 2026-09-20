@@ -196,7 +196,7 @@ html,body{background:#001a1a;min-height:100vh;overflow-x:hidden}
 <div class="W">
 <div class="Wt"><div class="Wn">git log --oneline --graph — Live Repository</div><div class="Wb">_</div><div class="Wb">&#9633;</div><div class="Wb">X</div></div>
 <div class="T Ts" id="git-log" style="min-height:80px">
-<span class="cd">Fetching from github.com/colonel1223/GameStudio ...</span>
+<span class="cd">Fetching from github.com/SpencerCottrell428/GameStudio ...</span>
 </div>
 </div>
 
@@ -280,7 +280,7 @@ html,body{background:#001a1a;min-height:100vh;overflow-x:hidden}
 </div>
 
 <div class="repo-link">
-<a href="https://github.com/colonel1223/GameStudio" target="_blank" rel="noopener">&#9632; View Full Source on GitHub &#8594; colonel1223/GameStudio</a>
+<a href="https://github.com/SpencerCottrell428/GameStudio" target="_blank" rel="noopener">&#9632; View Full Source on GitHub &#8594; SpencerCottrell428/GameStudio</a>
 </div>
 
 <!-- spacer for taskbar -->
@@ -326,7 +326,7 @@ var bootLines=[
   'Binding neural IPC socket: /tmp/umbral_ipc.sock',
   'Initializing X11 framebuffer ... 1920x1080@60Hz',
   'Loading GTK theme: LinuxClassic2001',
-  'Connecting to github.com/colonel1223/GameStudio ...',
+  'Connecting to github.com/SpencerCottrell428/GameStudio ...',
   '',
   'UMBRAL STUDIO v0.1.0 — ALL SYSTEMS NOMINAL',
   'Welcome, Spencer.',
@@ -518,7 +518,7 @@ function startThoughts(){
 /* LIVE GITHUB API                                                           */
 /* ═══════════════════════════════════════════════════════════════════════════ */
 function fetchGitHub(){
-  var api='https://api.github.com/repos/colonel1223/GameStudio';
+  var api='https://api.github.com/repos/SpencerCottrell428/GameStudio';
 
   fetch(api+'/commits?per_page=15')
     .then(function(r){return r.json()})
@@ -543,7 +543,7 @@ function fetchGitHub(){
         el.appendChild(ln);
       });
       var footer=document.createElement('div');
-      footer.innerHTML='<br><span class="cd">'+commits.length+' commits | </span><span class="cc">colonel1223/GameStudio</span>';
+      footer.innerHTML='<br><span class="cd">'+commits.length+' commits | </span><span class="cc">SpencerCottrell428/GameStudio</span>';
       el.appendChild(footer);
     })
     .catch(function(){
@@ -612,5 +612,5 @@ git push origin main
 
 echo ""
 echo "  ✓ LIVE at https://colonel1223.net/GameStudio/"
-echo "  ✓ (or https://colonel1223.github.io/GameStudio/)"
+echo "  ✓ (or https://spencercottrell428.github.io/GameStudio/)"
 echo ""

@@ -96,7 +96,7 @@ html,body{background:#001a1a;min-height:100vh;overflow-x:hidden}
 <div class="bi-role">Founder & Solo Developer — UMBRAL Studio</div>
 <div class="bi-bio">Economics student at SJSU who got tired of the gaming industry squeezing every dollar from players. So I decided to build something different — one person, ten AI agents, zero corporate interference. Every line of code is written with players in mind, not shareholders.</div>
 <div class="bi-links">
-<a href="https://github.com/colonel1223/GameStudio" target="_blank">&#9632; GitHub Repo</a>
+<a href="https://github.com/SpencerCottrell428/GameStudio" target="_blank">&#9632; GitHub Repo</a>
 <a href="https://colonel1223.net" target="_blank">&#9632; colonel1223.net</a>
 </div>
 <div class="bi-meta">
@@ -227,7 +227,7 @@ html,body{background:#001a1a;min-height:100vh;overflow-x:hidden}
 <br><span class="cr">*</span> <span class="ca">261de7b</span> <span class="cd">feat: shadow player controller + state machine</span>
 <br><span class="cr">*</span> <span class="ca">4c2f1a0</span> <span class="cd">init: UMBRAL project scaffold</span>
 <div class="sep"></div>
-<span class="cd" id="glog-footer">18 commits | colonel1223/GameStudio</span>
+<span class="cd" id="glog-footer">18 commits | SpencerCottrell428/GameStudio</span>
 </div>
 </div>
 
@@ -313,7 +313,7 @@ html,body{background:#001a1a;min-height:100vh;overflow-x:hidden}
 </div>
 </div>
 
-<div class="rl"><a href="https://github.com/colonel1223/GameStudio" target="_blank">&#9632; Full Source on GitHub &#8594; colonel1223/GameStudio</a></div>
+<div class="rl"><a href="https://github.com/SpencerCottrell428/GameStudio" target="_blank">&#9632; Full Source on GitHub &#8594; SpencerCottrell428/GameStudio</a></div>
 <div style="height:32px"></div>
 </div>
 
@@ -332,7 +332,7 @@ html,body{background:#001a1a;min-height:100vh;overflow-x:hidden}
 
 <script>
 /* ═══ BOOT ═══ */
-var bl=['BIOS Shadow Systems Inc. v4.20','CPU: Claude Sonnet 4 Neural Core [OK]','Memory: 755M agent workspace [PASS]','Loading kernel 6.8.0-umbral ...','Mounting /proc/agents ... 10 daemons','Starting creative_director [OK]','Starting narrative_designer [OK]','Starting art_director [OK]','Starting lead_programmer [OK]','Starting producer [OK]','Starting shader_artist [OK]','Binding IPC: /tmp/umbral_ipc.sock','X11: 1920x1080@60Hz','github.com/colonel1223/GameStudio [OK]','','UMBRAL STUDIO v2.0 — ALL SYSTEMS NOMINAL','Welcome, Spencer.'];
+var bl=['BIOS Shadow Systems Inc. v4.20','CPU: Claude Sonnet 4 Neural Core [OK]','Memory: 755M agent workspace [PASS]','Loading kernel 6.8.0-umbral ...','Mounting /proc/agents ... 10 daemons','Starting creative_director [OK]','Starting narrative_designer [OK]','Starting art_director [OK]','Starting lead_programmer [OK]','Starting producer [OK]','Starting shader_artist [OK]','Binding IPC: /tmp/umbral_ipc.sock','X11: 1920x1080@60Hz','github.com/SpencerCottrell428/GameStudio [OK]','','UMBRAL STUDIO v2.0 — ALL SYSTEMS NOMINAL','Welcome, Spencer.'];
 var be=document.getElementById('bl'),bs=document.getElementById('boot'),dk=document.getElementById('dk'),tbr=document.getElementById('tb'),bi=0;
 function bn(){if(bi>=bl.length){setTimeout(function(){bs.classList.add('off');dk.classList.add('on');tbr.style.display='flex';setTimeout(function(){bs.style.display='none'},800);go();},500);return;}var s=document.createElement('span');s.textContent=bl[bi];be.appendChild(s);bi++;setTimeout(bn,bi<3?180:bi<10?90:60);}
 setTimeout(bn,300);
@@ -416,7 +416,7 @@ setTimeout(a,600);setTimeout(a,2200);setInterval(a,4500);}
 
 /* ═══ GITHUB API (with full fallback) ═══ */
 function ghAPI(){
-var api='https://api.github.com/repos/colonel1223/GameStudio';
+var api='https://api.github.com/repos/SpencerCottrell428/GameStudio';
 
 fetch(api+'/commits?per_page=20').then(function(r){
 if(!r.ok)throw new Error(r.status);return r.json();
@@ -444,7 +444,7 @@ if(msg.length>55)msg=msg.substring(0,53)+'..';
 var hd=i===0?' <span class="cc">(HEAD)</span>':'';
 gl.innerHTML+='<span class="cr">*</span> <span class="ca">'+h+'</span> <span class="'+(i===0?'cw':'cd')+'">'+msg+'</span>'+hd+'<br>';
 });
-gl.innerHTML+='<div class="sep"></div><span class="cd">'+c.length+' commits | colonel1223/GameStudio</span>';
+gl.innerHTML+='<div class="sep"></div><span class="cd">'+c.length+' commits | SpencerCottrell428/GameStudio</span>';
 
 /* devlog */
 var dl=document.getElementById('devlog');dl.innerHTML='';
@@ -491,4 +491,3 @@ console.log('GitHub tree API unavailable ('+err.message+') — using cached file
 </script>
 </body>
 </html>
-
